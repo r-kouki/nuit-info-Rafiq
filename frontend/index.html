@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafiq-AI - Secrétaire Virtuel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🤖 Rafiq-AI</h1>
+            <p>Secrétaire Virtuel pour la Nuit de l'Info 2025</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Panel: Knowledge Base Upload -->
+            <aside class="knowledge-panel">
+                <h2>📝 Base de Connaissances</h2>
+                <p class="description">
+                    Collez votre texte (FAQ, informations, etc.) pour que Rafiq-AI réponde uniquement à partir de ce
+                    contenu.
+                </p>
+
+                <textarea id="knowledgeInput" placeholder="Collez votre texte ici..." rows="10"></textarea>
+
+                <div class="button-group">
+                    <button id="addKnowledgeBtn" class="btn btn-primary">
+                        <span class="btn-text">Ajouter</span>
+                        <span class="loader" style="display:none;"></span>
+                    </button>
+                    <button id="clearKnowledgeBtn" class="btn btn-secondary">
+                        Réinitialiser
+                    </button>
+                </div>
+
+                <div id="knowledgeStatus" class="status-message"></div>
+
+                <div class="mode-indicator">
+                    <strong>Mode actuel:</strong>
+                    <span id="currentMode" class="mode-badge mode-qdrant">Défi National</span>
+                </div>
+            </aside>
+
+            <!-- Right Panel: Chat Interface -->
+            <main class="chat-panel">
+                <div class="chat-header">
+                    <h2>💬 Chat avec Rafiq-AI</h2>
+                </div>
+
+                <div id="chatMessages" class="chat-messages">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            Bonjour ! Je suis Rafiq-AI, votre secrétaire virtuel.
+                            Posez-moi vos questions sur la Nuit de l'Info ou ajoutez votre propre base de connaissances.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <input type="text" id="userInput" placeholder="Posez votre question..." autocomplete="off">
+                    <button id="sendBtn" class="btn btn-send">
+                        Envoyer
+                    </button>
+                </div>
+
+                <!-- Citations Section (Collapsible) -->
+                <div id="citationsContainer" class="citations-container" style="display:none;">
+                    <div class="citations-header" id="citationsToggle">
+                        <span>📚 Sources utilisées</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div id="citationsContent" class="citations-content">
+                        <!-- Citations will be inserted here -->
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

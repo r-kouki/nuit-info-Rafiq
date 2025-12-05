@@ -1,0 +1,220 @@
+{
+  "sections": [
+    {
+      "page_content": "• Le projet NIRD (Noyau Interdisciplinaire de la Résilience Durable) cherche à prolonger la durée de vie du matériel scolaire en privilégiant la sobriété numérique, la recondition des PC et l’adoption de logiciels libres.\n• Ses fondements reposent sur des besoins identifiés : fin du support de Windows 10, nécessité de renforcer la souveraineté numérique, transition écologique et amélioration des distributions GNU/Linux.\n• L’initiative valorise l’inclusivité, la réduction de l’empreinte carbone, l’utilisation de services en ligne via un simple navigateur et la formation des élèves à des pratiques responsables.\n• Elle s’appuie sur des textes officiels (stratégie nationale pour un numérique responsable, doctrine technique du numérique pour l’éducation, feuilles de route pour l’allongement de la durée d’usage) qui encouragent l’usage d’outils libres, la rénovation des parcs existants et l’écoconception.\n• Les objectifs sont de sensibiliser les communautés, de mettre à disposition des ressources pédagogiques et de créer un réseau permettant l’entraide et la mutualisation d’expériences en matière de reconditionnement et de logiciels libres.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 1,
+        "title": "Principes du NIRD"
+      }
+    },
+    {
+      "page_content": "• La phase de mobilisation du NIRD démarre lorsqu’un enseignant contacte l’équipe, sensibilise ses collègues et la direction et intègre l’établissement à un groupe d’échange (Tchap) pour bénéficier d’expériences partagées.\n• Elle consiste à informer les acteurs (enseignants, élèves, familles) sur l’intérêt du reconditionnement et de Linux, à distribuer une documentation grand public et à préparer le terrain pour des expérimentations.\n• Les équipes de pilotage cherchent des soutiens locaux (collectivités, associations) pour l’acquisition de matériel usagé et pour l’accompagnement technique.\n• Cette étape permet aussi de fédérer la communauté éducative autour de valeurs de sobriété, de durabilité et de souveraineté numérique avant de passer à des tests concrets.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 2,
+        "title": "NIRD : phase mobilisation"
+      }
+    },
+    {
+      "page_content": "• Systèmes d’exploitation : Windows et macOS peuvent être remplacés par des distributions GNU/Linux (Ubuntu, Debian, Fedora, PrimTux) ou par FreeBSD, des systèmes libres offrant sécurité et personnalisation.\n• Suite bureautique : Microsoft Office 365 a pour alternatives LibreOffice ou OnlyOffice, qui sont gratuites et compatibles avec les formats de documents propriétaires.\n• Stockage et synchronisation : Google Drive, Dropbox et OneDrive peuvent être remplacés par Nextcloud ou Syncthing, permettant d’héberger et de partager des fichiers sur son propre serveur.\n• Recherche web : les moteurs centralisés comme Google ou Bing peuvent être substitués par SearXNG, MetaGer ou Qwant, des métamoteurs privés et open source.\n• Navigateur : Google Chrome et Safari ont pour alternatives libres Firefox, LibreWolf ou Brave, qui respectent mieux la vie privée et sont entièrement open source.\n• Messagerie et collaboration : Slack, Teams ou Discord peuvent être remplacés par Matrix (Element), Mattermost ou Rocket.Chat ; Zoom et Meet peuvent être remplacés par Jitsi ou BigBlueButton.\n• Cloud computing : les services AWS ou Google Cloud peuvent céder la place à un auto‑hébergement via YunoHost, CasaOS ou des solutions basées sur Docker et Kubernetes open source.\n• Intelligence artificielle : les solutions propriétaires (GPT‑4, Gemini) peuvent être remplacées par des modèles ouverts comme Mistral 3, Llama 3/4 ou des déploiements locaux via Ollama.\n• Moteurs de recherche d’applications : l’App Store d’Apple ou le Google Play Store peuvent être remplacés par F‑Droid ou les dépôts de distributions Linux pour installer des applications libres.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 26,
+        "title": "Alternatives open‑source"
+      }
+    },
+    {
+      "page_content": "• NIRD – site officiel et documentation : https://nird.forge.apps.education.fr (présentation des phases de mobilisation, d’expérimentation et d’intégration du projet).\n• Nuit de l’Info – site officiel et sujet 2025 : https://www.nuitdelinfo.com (historique, objectifs, défis créatifs et thème « Village numérique résistant »).\n• Sobriété numérique – Shift Project : https://theshiftproject.org (rapports et chiffres sur l’empreinte environnementale du numérique).\n• Low‑tech et minimal computing : https://sas-dhrh.github.io/dhcc-toolkit (principes du minimal computing et recommandations de conception).\n• Référentiel d’écoconception (RGESN) : https://ecoresponsable.numerique.gouv.fr (guidelines pour évaluer l’impact des services numériques).\n• Linux – présentation générale : https://www.linux.org et https://wiki.debian.org (historique, licences et distributions).\n• FreeBSD – documentation : https://www.freebsd.org (caractéristiques et usages du système).\n• LibreOffice – site officiel : https://www.libreoffice.org (modules et philosophie du projet).\n• Nextcloud – documentation : https://nextcloud.com (fonctionnalités, applications et sécurité).\n• YunoHost – documentation : https://doc.yunohost.org (auto‑hébergement et gestion des applications).\n• CasaOS – présentation : https://casaos.zibaplace.com ou via des pages communautaires comme https://www.awesome-homelab.com/item/casaos (fonctionnalités et cas d’usage).\n• SearXNG – documentation : https://docs.searxng.org (métamoteur de recherche privé et open source).\n• Mistral AI – annonce Mistral 3 : https://mistral.ai/news/mistral-3 (description des modèles open source).\n• Llama – article Wikipédia : https://en.wikipedia.org/wiki/Llama_(language_model) (historique et licences des versions de Llama).\n• Ollama – guide d’installation : https://thoughtbot.com/blog/how-to-use-open-source-LLM-model-locally (mise en place d’Ollama et utilisation de modèles locaux).\n• Tutoriel minimal computing – article sur la sobriété numérique dans la recherche : https://pmc.ncbi.nlm.nih.gov/articles/PMC8452068 (dix règles pour un calcul durable).",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 27,
+        "title": "Liens de référence"
+      }
+    },
+    {
+      "page_content": "• La phase d’expérimentation du NIRD consiste à tester l’usage de Linux et des machines reconditionnées dans un établissement pilote.\n• Les enseignants mettent en place un club pour rénover des ordinateurs, installent des distributions adaptées aux écoles (PrimTux, Debian…) et évaluent l’intégration dans les cours.\n• Des formations sont organisées pour apprendre à utiliser les outils libres et à entretenir le parc ; les retours d’expérience sont récoltés et partagés avec la communauté.\n• Cette phase implique souvent la participation des collectivités pour le financement et l’accompagnement, ainsi que l’identification de services pédagogiques compatibles avec des solutions libres.\n• Elle permet d’identifier les réussites et les obstacles avant d’étendre l’initiative à tout l’établissement.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 3,
+        "title": "NIRD : phase expérimentation"
+      }
+    },
+    {
+      "page_content": "• Dans la phase d’intégration, le NIRD s’inscrit durablement dans le projet d’établissement : l’usage de Linux et du matériel reconditionné est formalisé dans les documents institutionnels.\n• L’équipe assure l’intégration des postes GNU/Linux au réseau, la prise en charge des logiciels libres et l’accompagnement des utilisateurs.\n• Des partenariats avec les collectivités sont recherchés pour intégrer le reconditionnement dans les cahiers des charges et obtenir un soutien financier et logistique.\n• La démarche vise à généraliser la sobriété numérique, renforcer la résilience technologique et créer un cadre pérenne pour la maintenance et la formation continue.\n• Cette étape finalise la transition en partageant les résultats et en encourageant d’autres établissements à suivre le modèle NIRD.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 4,
+        "title": "NIRD : phase intégration"
+      }
+    },
+    {
+      "page_content": "• Les collectivités bénéficient du NIRD en réduisant les déchets électroniques, en luttant contre la fracture numérique et en favorisant l’innovation et la souveraineté grâce aux logiciels libres.\n• Le projet aide à harmoniser les politiques publiques en matière de numérique responsable, optimise les coûts en prolongeant la durée d’usage du matériel et s’inscrit dans les démarches écologiques.\n• Les acteurs locaux peuvent soutenir le NIRD en facilitant l’intégration technique (réseau, authentification), en finançant la recondition, en promouvant les initiatives locales et en offrant des formations.\n• Une gouvernance adaptée est nécessaire : ajustement des marchés publics, partenariats avec des associations de reconditionnement et alignement sur les plans d’action territoriaux.\n• Cette approche collaborative renforce l’ancrage territorial du NIRD et favorise le développement d’un écosystème de sobriété numérique durable.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 5,
+        "title": "NIRD : bénéfices et soutien"
+      }
+    },
+    {
+      "page_content": "• La Nuit de l’Info est un hackathon national créé en 2006 qui réunit chaque année des milliers d’étudiants, enseignants et entreprises pendant une nuit pour développer une application web autour d’un thème sociétal.\n• L’événement se déroule du coucher au lever du soleil ; il encourage des équipes pluridisciplinaires (informatique, marketing, communication) à relever des défis créatifs proposés par des partenaires industriels.\n• Les participants choisissent des challenges alignés avec des valeurs telles que l’accessibilité, le développement durable ou l’innovation et travaillent en temps réel dans une ambiance festive et collaborative.\n• Outre la compétition, la Nuit de l’Info favorise les rencontres avec des professionnels, la mise en pratique de connaissances et l’apprentissage par la pratique ; environ 4 000 étudiants y participent chaque année.\n• Les entreprises offrent des prix thématiques, ce qui motive les équipes à explorer des sujets variés allant de la technologie à la responsabilité sociétale.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 6,
+        "title": "Nuit de l’Info : esprit"
+      }
+    },
+    {
+      "page_content": "• Le sujet 2025 de la Nuit de l’Info, intitulé « Village numérique résistant », invite les équipes à concevoir une application ludique pour promouvoir le projet NIRD et sensibiliser à la souveraineté numérique.\n• Le défi encourage l’utilisation de matériel reconditionné, de logiciels libres et de contributions communautaires afin de réduire la dépendance aux géants du numérique.\n• Les participants doivent proposer une interface conviviale intégrant des contenus pédagogiques (vidéos, podcasts, articles) pour expliquer la fin du support de Windows 10 et valoriser les alternatives comme Linux.\n• L’application est censée mettre en avant les actions clés du NIRD : sensibilisation, ateliers de reconditionnement, diffusion de primTux, mutualisation des ressources via la Forge des communs.\n• L’objectif est de produire une œuvre originale qui allie créativité, esprit de fête et message sérieux sur la résilience numérique et la sobriété technologique.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 7,
+        "title": "Nuit de l’Info 2025"
+      }
+    },
+    {
+      "page_content": "• La sobriété numérique vise à réduire l’empreinte environnementale du numérique en limitant le nombre d’appareils, le volume de données et la consommation énergétique des services.\n• Selon des études, la consommation énergétique du numérique croît d’environ 9 % par an et représente près de 3,7 % des émissions mondiales de gaz à effet de serre ; la fabrication des équipements et l’usage des terminaux sont les principales sources d’impact.\n• Le concept est apparu en 2008 à l’initiative de GreenIT.fr et il englobe la réduction des logiciels gourmands (« obésiciels »), la lutte contre l’obsolescence programmée et la limitation de l’hyperconnexion.\n• La sobriété numérique implique aussi de concevoir des services sobres (compression, optimisation, décentralisation) et de sensibiliser les utilisateurs à l’adaptation des usages (réparer, partager, recycler).\n• En adoptant des pratiques de sobriété, les organisations peuvent abaisser leur empreinte carbone, réduire les coûts énergétiques et favoriser une utilisation durable du numérique.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 8,
+        "title": "Sobriété numérique"
+      }
+    },
+    {
+      "page_content": "• La « low‑tech » est une démarche qui privilégie des solutions techniques simples, robustes et accessibles afin de réduire la consommation de ressources et de renforcer l’autonomie des utilisateurs.\n• Elle s’inscrit en opposition au productivisme : les low‑tech favorisent la sobriété, la relocalisation des usages et la réappropriation des connaissances par les communautés.\n• Des études soulignent l’importance de la dimension sociale : ces initiatives répondent à des besoins locaux (construction, mobilité, agriculture, numérique) mais se heurtent à une fragilité économique et à des tentatives de récupération (« low‑techwashing »).\n• Le minimal computing promeut des sites statiques, un design épuré, l’élimination des dépendances superflues et des hébergements écologiques ; il encourage la réduction des scripts, des images et des effets visuels non indispensables.\n• Choisir des solutions low‑tech implique aussi de conserver et réparer les appareils le plus longtemps possible, de réduire la taille des services numériques et d’assurer une accessibilité inclusive pour ne laisser personne de côté.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 9,
+        "title": "Low‑tech et minimalisme"
+      }
+    },
+    {
+      "page_content": "• Le numérique responsable se traduit par l’écoconception des services et la prise en compte de leur utilité, de leur accessibilité et de leur impact environnemental dès la conception.\n• Le Référentiel général d’écoconception (RGESN) incite à évaluer l’utilité réelle d’un service avant de le développer et à limiter les ressources nécessaires (réduction des requêtes, optimisation des images, sobriété des interfaces).\n• Il couvre l’architecture, l’UX/UI, le contenu, le front et le back‑end, l’hébergement et les algorithmes ; chaque domaine doit être optimisé pour diminuer l’empreinte énergétique.\n• Les lignes directrices incluent la compatibilité avec des appareils anciens, l’évitement de l’obsolescence logicielle, la simplification de la navigation et l’alignement sur les objectifs de développement durable.\n• Cette approche encourage la frugalité, l’accessibilité pour tous (y compris hors ligne), et l’adoption de solutions locales ou low‑tech, contribuant à un numérique plus durable.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 10,
+        "title": "Numérique responsable"
+      }
+    },
+    {
+      "page_content": "• Linux est un système d’exploitation libre créé en 1991 par Linus Torvalds ; il se compose d’un noyau et d’outils utilisateur et est distribué sous diverses licences open source.\n• Sa modularité permet de l’adapter à des usages variés : serveurs, superordinateurs, appareils embarqués, smartphones et ordinateurs personnels.\n• Il est reconnu pour sa stabilité, sa sécurité et sa personnalisation ; de nombreuses distributions (Ubuntu, Debian, Fedora, PrimTux) offrent des environnements adaptés aux besoins des utilisateurs.\n• L’adoption de Linux favorise la souveraineté numérique, l’évitement des licences coûteuses et la compatibilité avec du matériel ancien, ce qui prolonge la durée de vie des équipements.\n• Son modèle de développement communautaire encourage l’apprentissage, la collaboration et le partage, au cœur des valeurs du NIRD et des pratiques frugales.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 11,
+        "title": "Système Linux"
+      }
+    },
+    {
+      "page_content": "• FreeBSD est un système d’exploitation libre utilisé sur les serveurs, les postes de travail et les plateformes embarquées ; il offre des fonctionnalités avancées de réseau, de sécurité et de stockage.\n• Fruit de plus de 30 ans de développement communautaire, il est réputé pour sa robustesse, sa performance et son modèle de licence permissive.\n• De nombreux sites à fort trafic et appareils intégrés (routeurs, pare‑feux) reposent sur FreeBSD, qui constitue une alternative crédible aux systèmes propriétaires.\n• Sa stabilité en production en fait un choix privilégié pour des applications critiques et il complète l’écosystème des systèmes libres promus par le NIRD.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 12,
+        "title": "Système FreeBSD"
+      }
+    },
+    {
+      "page_content": "• LibreOffice est une suite bureautique libre et gratuite issue du projet OpenOffice.org ; elle est gérée par la fondation The Document Foundation, une organisation à but non lucratif.\n• Compatible avec les formats Microsoft Office/365, elle propose plusieurs modules : Writer (traitement de texte), Calc (tableur), Impress (présentations), Draw (dessin), Base (bases de données) et Math (formules).\n• Le logiciel respecte la vie privée en n’intégrant pas de collecte de données et il permet une interopérabilité totale avec des documents existants.\n• Son développement communautaire encourage la collaboration, la contribution de bénévoles et la diffusion d’outils accessibles à tous ; il s’inscrit ainsi dans la philosophie de souveraineté numérique du NIRD.\n• LibreOffice est disponible sur Windows, macOS et Linux, ce qui facilite son adoption dans des environnements mixtes.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 13,
+        "title": "Suite LibreOffice"
+      }
+    },
+    {
+      "page_content": "• Nextcloud est une plateforme libre de synchronisation et de partage de fichiers qui permet aux utilisateurs de contrôler leurs données et de collaborer en temps réel.\n• Ses fonctionnalités clés incluent le partage granulaire, la collaboration en ligne sur des documents, un chat et une visioconférence intégrés, ainsi que la gestion de calendriers et contacts.\n• L’écosystème d’extensions propose des centaines d’applications (Deck pour la gestion de projets, Notes, formulaires, etc.) et l’intégration avec des services externes (Google Drive, Dropbox, Microsoft Teams, AWS S3).\n• Nextcloud propose des clients mobiles et de bureau avec accès hors ligne, un versionnage automatique, un chiffrement de bout en bout, des notifications et une interface personnalisable.\n• La plateforme intègre des mesures de sécurité robustes (TLS, authentification à deux facteurs, contrôle d’accès, détection de force brute) et inclut des options d’accessibilité pour différents publics, renforçant sa pertinence dans un numérique responsable.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 14,
+        "title": "Plateforme Nextcloud"
+      }
+    },
+    {
+      "page_content": "• YunoHost est une distribution basée sur Debian conçue pour démocratiser l’auto‑hébergement en simplifiant la gestion de serveur tout en restant fiable, sécurisée et légère.\n• Le système propose une interface web conviviale et une ligne de commande pour administrer le serveur, déployer plus de 500 applications en quelques clics, gérer les utilisateurs via LDAP et les noms de domaine.\n• Il inclut un serveur de messagerie complet (Postfix, Dovecot, OpenDKIM) et automatise la gestion des certificats SSL avec Let’s Encrypt ; des outils de sauvegarde et restauration sont intégrés.\n• La sécurité est assurée par des mécanismes comme fail2ban et un pare‑feu nftables ; les applications fonctionnent sous des comptes dédiés pour limiter les privilèges.\n• Projet libre et non commercial, YunoHost promeut la décentralisation et des valeurs sociales (justice, féminisme, anti‑racisme) ; il s’adresse à des structures modestes plutôt qu’à des environnements multi‑locataires lourds.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 15,
+        "title": "Auto‑hébergement YunoHost"
+      }
+    },
+    {
+      "page_content": "• CasaOS est un système open source axé sur le cloud personnel qui s’appuie sur l’écosystème Docker pour simplifier la gestion des applications auto‑hébergées.\n• Il offre un tableau de bord élégant permettant d’installer des applications populaires (Plex, Nextcloud, Nginx, etc.) et de gérer les données sans compétences techniques avancées.\n• La plateforme est compatible avec divers matériels (ZimaBoard, Intel NUC, Raspberry Pi, architectures amd64/armv7/arm64) et prend en charge l’accès distant sécurisé.\n• CasaOS centralise le stockage de fichiers, supprime la dépendance à des services cloud multiples et propose plus de 20 applications préinstallées et plus de 50 apps communautaires.\n• Sous licence Apache 2.0, elle encourage la contribution et l’expérimentation ; ses cas d’usage vont du centre de données domestique au serveur multimédia en passant par un environnement de développement flexible.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 16,
+        "title": "Système CasaOS"
+      }
+    },
+    {
+      "page_content": "• SearXNG est un métamoteur de recherche libre et personnalisable qui agrège les résultats de dizaines de services sans collecter de données personnelles.\n• Contrairement aux moteurs classiques, il ne trace pas ses utilisateurs et peut être utilisé via le réseau Tor pour accroître l’anonymat ; il est ainsi adapté aux organisations soucieuses de la confidentialité.\n• Ses requêtes sont envoyées à plusieurs moteurs (jusqu’à plus de 70 selon la configuration) et les réponses sont combinées pour offrir une vue diversifiée (web, images, vidéos, actualités).\n• L’outil est entièrement open source et peut être déployé localement ; il est configurable pour sélectionner les sources, personnaliser l’interface et l’intégrer à des workflows existants.\n• L’utilisation de SearXNG contribue à la souveraineté numérique en évitant la dépendance aux services centralisés et en offrant un moteur de recherche neutre et respectueux des données.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 17,
+        "title": "Moteur SearXNG"
+      }
+    },
+    {
+      "page_content": "• La famille de modèles Mistral 3 représente la nouvelle génération de systèmes de traitement du langage de Mistral AI ; elle inclut des modèles denses de 14 , 8 et 3 milliards de paramètres et un modèle mixture d’experts de 41 milliards de paramètres (« Mistral Large 3 »).\n• Tous les modèles sont publiés sous licence Apache 2.0, ce qui permet un usage commercial et la modification sans contraintes, avec l’objectif de démocratiser l’intelligence artificielle.\n• Mistral 3 se distingue par un excellent rapport performance‑coût : il est optimisé pour tourner depuis les centres de données jusqu’aux appareils en périphérie, et des checkpoints compressés facilitent le déploiement.\n• Les variantes « Ministral 3 » sont disponibles en versions de base, instruct et reasoning pour un usage local ; elles sont conçues pour des tâches d’inférence et d’agent conversationnel à moindre coût.\n• Le partenariat avec NVIDIA et Red Hat a permis d’optimiser l’exécution et d’offrir un support multimodal (texte et image) et multilingue, plaçant Mistral 3 parmi les modèles ouverts les plus performants.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 18,
+        "title": "IA Mistral 3"
+      }
+    },
+    {
+      "page_content": "• Llama est une famille de modèles de langage développée par Meta AI à partir de février 2023 ; ses versions vont de quelques milliards à plusieurs centaines de milliards de paramètres et servent de base à des modèles de fondation et de chat.\n• Llama 1 a été diffusé sous licence non commerciale et réservé aux chercheurs ; une fuite de ses poids a toutefois favorisé son adoption et l’émergence de nombreux outils.\n• Llama 2 (7, 13 et 70 milliards de paramètres) a élargi l’accès en permettant certains usages commerciaux ; il reste soumis à une politique d’utilisation acceptable, ce qui signifie qu’il n’est pas totalement open source selon la définition de l’Open Source Initiative.\n• Llama 3 (versions 8 B et 70 B) est pré-entraîné sur environ 15 000 milliards de tokens provenant de sources publiques ; il est disponible en versions base et instruct et a été utilisé pour intégrer des assistants virtuels dans Facebook et WhatsApp.\n• Llama 4 (2025) adopte une architecture mixture d’experts et propose des modèles multilingues et multimodaux ; bien que Meta parle « d’ouverture », la licence reste propriétaire et l’accès aux données d’entraînement n’est pas public.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 19,
+        "title": "Modèles Llama"
+      }
+    },
+    {
+      "page_content": "• Ollama est un outil libre qui simplifie le déploiement de modèles de langage sur une machine locale et fournit une API pour interagir avec ces modèles.\n• Disponible pour macOS, Windows et Linux, il s’installe via un script ou un paquet et propose aussi une image Docker ; l’installation sur Linux peut se faire en exécutant : curl -fsSL https://ollama.com/install.sh | sh.\n• Une fois l’application installée, l’utilisateur choisit un modèle parmi ceux proposés (Gemma 3, LLaMa, Mistral, etc.) et le télécharge via la commande « ollama pull <nom_du_modèle> » ; un serveur local est lancé avec « ollama serve » et une conversation se crée avec « ollama run <modèle> ».\n• Ollama expose des points d’API (comme /api/chat) permettant l’intégration dans des applications ; il est donc possible de dialoguer avec un LLM local par requêtes HTTP.\n• Cette solution offre un contrôle total sur les données, favorise l’expérimentation et permet d’utiliser des modèles ouverts sans recourir à des services cloud, répondant ainsi aux exigences de souveraineté et de frugalité.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 20,
+        "title": "Outil Ollama"
+      }
+    },
+    {
+      "page_content": "• Construire un PC frugal implique de privilégier du matériel à faible consommation : processeur basse tension (ARM ou Intel N), stockage SSD, mémoire raisonnable et exclusion de GPU énergivores.\n• Réutiliser et réparer un ordinateur existant est préférable à l’achat neuf ; choisir un boîtier compact, un bloc d’alimentation certifié 80 Plus et des périphériques recyclés réduit l’empreinte globale.\n• Installer une distribution GNU/Linux légère (Debian, Xubuntu, PrimTux) avec un environnement de bureau minimaliste limite la charge système et prolonge la vie de l’équipement.\n• Ajuster les paramètres d’économie d’énergie (veille, suspension, luminosité) et privilégier un écran de petite taille ou réutilisé réduit la consommation électrique.\n• Un PC frugal se combine bien avec des pratiques de minimal computing : utiliser des logiciels sobres, éviter l’excès de scripts et de dépendances, stocker les données localement et limiter les synchronisations avec le cloud.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 21,
+        "title": "Configuration PC frugale"
+      }
+    },
+    {
+      "page_content": "• Pour installer Linux, choisir une distribution adaptée (Ubuntu, Debian, Fedora ou PrimTux pour l’éducation), télécharger l’image ISO et créer une clé USB bootable à l’aide d’outils comme Rufus ou balenaEtcher.\n• Sauvegarder les données existantes, démarrer l’ordinateur depuis la clé USB et suivre l’assistant d’installation : sélection de la langue, du fuseau horaire, création des partitions (ou remplacement du système existant), configuration du compte utilisateur et mot de passe.\n• Après l’installation, redémarrer, effectuer les mises à jour avec le gestionnaire de paquets (apt, dnf, pacman…) et installer les pilotes nécessaires (Wi‑Fi, carte graphique).\n• Configurer le système pour une utilisation frugale en désactivant les services inutiles, en choisissant un environnement graphique léger (XFCE, LXQt) et en installant les logiciels libres requis (LibreOffice, Firefox, Nextcloud client).",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 22,
+        "title": "Tutoriel installation Linux"
+      }
+    },
+    {
+      "page_content": "• L’installation de Nextcloud requiert un serveur sous Linux (ou un NAS) doté d’un accès root ; choisir la méthode adaptée : paquet Snap, image Docker, conteneur YunoHost ou installation manuelle.\n• Pour une installation manuelle, installer un serveur web (Apache ou Nginx), PHP et ses extensions, ainsi qu’une base de données (MariaDB ou PostgreSQL) ; créer une base et un utilisateur Nextcloud.\n• Télécharger l’archive Nextcloud depuis le site officiel, décompresser-la dans le répertoire web (/var/www/nextcloud) et attribuer les droits nécessaires ; configurer le vhost et activer les certificats TLS avec Let’s Encrypt.\n• Lancer l’installeur via un navigateur (http://votre\ndomaine/nextcloud), définir l’utilisateur administrateur et les informations de base de données ; une fois l’installation terminée, connecter les clients mobile et bureau et ajuster les paramètres (stockage externe, groupes, applications).\n• Pour une approche plus simple, utiliser YunoHost ou CasaOS qui intègrent un installeur en un clic et gèrent automatiquement le certificat, la base et la mise à jour.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 23,
+        "title": "Tutoriel Nextcloud"
+      }
+    },
+    {
+      "page_content": "• Pour déployer un moteur SearXNG, choisir un serveur sous GNU/Linux et installer les dépendances (git, Python 3, libraries) ; cloner le dépôt SearXNG depuis GitHub.\n• Configurer le fichier settings.yml en sélectionnant les moteurs de recherche à interroger, la langue, la catégorie (web, images, vidéos) et les options de confidentialité (proxy, Tor).\n• Lancer le service via une commande Python (uvicorn searxng.app:app) ou utiliser un conteneur Docker pour simplifier le déploiement ; tester l’accès via http://localhost:port.\n• Pour une utilisation sécurisée, mettre en place un serveur reverse proxy (Nginx) avec HTTPS et protéger l’accès par un réseau privé ou un VPN.\n• Des projets comme YunoHost proposent des paquets SearXNG prêts à l’emploi ; l’intégration dans un portail unifié facilite l’authentification et la configuration.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 24,
+        "title": "Tutoriel SearXNG"
+      }
+    },
+    {
+      "page_content": "• L’auto‑hébergement minimaliste consiste à exploiter un mini‑serveur (Raspberry Pi, NUC) avec un système Debian ou Ubuntu, placé dans un lieu disposant d’une connexion stable et d’une alimentation sécurisée.\n• Mettre à jour le système, activer un pare‑feu et ouvrir uniquement les ports nécessaires (SSH, HTTP/HTTPS) ; utiliser des outils comme Fail2ban pour bloquer les attaques par force brute.\n• Installer un gestionnaire d’applications (Docker, YunoHost, CasaOS) pour simplifier le déploiement de services (Nextcloud, email, wiki) ; configurer un nom de domaine et des certificats SSL avec Let’s Encrypt.\n• Privilégier des applications légères et locales (Etherpad, Jitsi self‑hosted) et limiter les synchronisations externes ; planifier des sauvegardes régulières sur un disque externe ou un stockage distant chiffré.\n• Documenter la configuration et surveiller l’utilisation des ressources afin de pouvoir maintenir et dépanner le serveur ; un auto‑hébergement minimal réduit les coûts, augmente la souveraineté et limite l’impact environnemental.",
+      "metadata": {
+        "source": "DeepResearch",
+        "page": 25,
+        "title": "Auto‑hébergement minimal"
+      }
+    }
+  ]
+}

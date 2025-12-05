@@ -1,0 +1,357 @@
+{
+    "info": {
+        "_postman_id": "rafiq-ai-collection",
+        "name": "Rafiq-AI API Tests",
+        "description": "Complete API collection for testing Rafiq-AI endpoints",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "1. Create New Session",
+            "event": [
+                {
+                    "listen": "test",
+                    "script": {
+                        "exec": [
+                            "// Save session_id to environment",
+                            "var jsonData = pm.response.json();",
+                            "pm.environment.set(\"session_id\", jsonData.session_id);",
+                            "",
+                            "// Tests",
+                            "pm.test(\"Status code is 200\", function () {",
+                            "    pm.response.to.have.status(200);",
+                            "});",
+                            "",
+                            "pm.test(\"Response has session_id\", function () {",
+                            "    pm.expect(jsonData.session_id).to.be.a('string');",
+                            "});"
+                        ],
+                        "type": "text/javascript"
+                    }
+                }
+            ],
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://37.59.116.54:8000/session/new",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "session",
+                        "new"
+                    ]
+                },
+                "description": "Creates a new session and returns a session_id"
+            },
+            "response": []
+        },
+        {
+            "name": "2. Add Custom Knowledge",
+            "event": [
+                {
+                    "listen": "test",
+                    "script": {
+                        "exec": [
+                            "pm.test(\"Status code is 200\", function () {",
+                            "    pm.response.to.have.status(200);",
+                            "});",
+                            "",
+                            "pm.test(\"Response has success status\", function () {",
+                            "    var jsonData = pm.response.json();",
+                            "    pm.expect(jsonData.status).to.eql('success');",
+                            "});"
+                        ],
+                        "type": "text/javascript"
+                    }
+                }
+            ],
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"session_id\": \"{{session_id}}\",\n    \"text\": \"Rafiq-AI est un assistant virtuel développé pour la Nuit de l'Info 2025. Il utilise l'intelligence artificielle pour répondre aux questions sur le projet NIRD et la sobriété numérique. Le chatbot supporte le français et le dialecte Hassaniya.\"\n}"
+                },
+                "url": {
+                    "raw": "http://37.59.116.54:8000/add-knowledge",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "add-knowledge"
+                    ]
+                },
+                "description": "Adds custom knowledge to the session's in-memory knowledge base"
+            },
+            "response": []
+        },
+        {
+            "name": "3. Chat - French Question",
+            "event": [
+                {
+                    "listen": "test",
+                    "script": {
+                        "exec": [
+                            "pm.test(\"Status code is 200\", function () {",
+                            "    pm.response.to.have.status(200);",
+                            "});",
+                            "",
+                            "pm.test(\"Response has answer\", function () {",
+                            "    var jsonData = pm.response.json();",
+                            "    pm.expect(jsonData.answer).to.be.a('string');",
+                            "    pm.expect(jsonData.answer.length).to.be.above(0);",
+                            "});",
+                            "",
+                            "pm.test(\"Response has sources\", function () {",
+                            "    var jsonData = pm.response.json();",
+                            "    pm.expect(jsonData.sources).to.be.an('array');",
+                            "});"
+                        ],
+                        "type": "text/javascript"
+                    }
+                }
+            ],
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"session_id\": \"{{session_id}}\",\n    \"message\": \"C'est quoi le projet NIRD ?\"\n}"
+                },
+                "url": {
+                    "raw": "http://37.59.116.54:8000/chat",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "chat"
+                    ]
+                },
+                "description": "Send a French question to the chatbot"
+            },
+            "response": []
+        },
+        {
+            "name": "4. Chat - Alternatives Open Source",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"session_id\": \"{{session_id}}\",\n    \"message\": \"Donne-moi des alternatives open-source aux big tech\"\n}"
+                },
+                "url": {
+                    "raw": "http://37.59.116.54:8000/chat",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "chat"
+                    ]
+                },
+                "description": "Ask about open-source alternatives"
+            },
+            "response": []
+        },
+        {
+            "name": "5. Chat - Linux Question",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"session_id\": \"{{session_id}}\",\n    \"message\": \"C'est quoi Linux ?\"\n}"
+                },
+                "url": {
+                    "raw": "http://37.59.116.54:8000/chat",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "chat"
+                    ]
+                },
+                "description": "Ask about Linux"
+            },
+            "response": []
+        },
+        {
+            "name": "6. Chat - Greeting",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"session_id\": \"{{session_id}}\",\n    \"message\": \"Bonjour!\"\n}"
+                },
+                "url": {
+                    "raw": "http://37.59.116.54:8000/chat",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "chat"
+                    ]
+                },
+                "description": "Test greeting response"
+            },
+            "response": []
+        },
+        {
+            "name": "7. Chat - Hassaniya (Optional)",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"session_id\": \"{{session_id}}\",\n    \"message\": \"السلام عليكم، شنو هو NIRD؟\"\n}"
+                },
+                "url": {
+                    "raw": "http://37.59.116.54:8000/chat",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "chat"
+                    ]
+                },
+                "description": "Test Hassaniya language support (if enabled)"
+            },
+            "response": []
+        },
+        {
+            "name": "8. Delete Session",
+            "event": [
+                {
+                    "listen": "test",
+                    "script": {
+                        "exec": [
+                            "pm.test(\"Status code is 200\", function () {",
+                            "    pm.response.to.have.status(200);",
+                            "});"
+                        ],
+                        "type": "text/javascript"
+                    }
+                }
+            ],
+            "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                    "raw": "http://37.59.116.54:8000/session/{{session_id}}",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        "session",
+                        "{{session_id}}"
+                    ]
+                },
+                "description": "Deletes the session and clears custom knowledge"
+            },
+            "response": []
+        },
+        {
+            "name": "9. Health Check (Root)",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://37.59.116.54:8000/",
+                    "protocol": "http",
+                    "host": [
+                        "37",
+                        "59",
+                        "116",
+                        "54"
+                    ],
+                    "port": "8000",
+                    "path": [
+                        ""
+                    ]
+                },
+                "description": "Check if server is running (returns index.html)"
+            },
+            "response": []
+        }
+    ],
+    "variable": [
+        {
+            "key": "base_url",
+            "value": "http://37.59.116.54:8000",
+            "type": "string"
+        }
+    ]
+}
